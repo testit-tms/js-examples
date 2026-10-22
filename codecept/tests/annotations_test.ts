@@ -1,7 +1,7 @@
 Feature('Annotations tests');
 
 Scenario('Without annotation success', ({ I }) => {
-
+    I.dontSeeElement('//input');
   });
 
 Scenario('Without annotation failed', ({ I }) => {
@@ -13,6 +13,7 @@ Scenario('With external id annotation success',
     externalId: 'With_external_id_annotation_success',
   },
   ({ I }) => {
+    I.dontSeeElement('//input');
   });
 
 Scenario('With external id annotation failed',
@@ -28,6 +29,7 @@ Scenario('With display name annotation success',
     displayName: 'With_display_name_annotation_success DisplayName',
   },
   ({ I }) => {
+    I.dontSeeElement('//input');
   });
 
 Scenario('With display name annotation failed',
@@ -43,6 +45,7 @@ Scenario('With title annotation success',
     title: 'title_annotation_success Title',
   },
   ({ I }) => {
+    I.dontSeeElement('//input');
   });
 
 Scenario('With title annotation failed',
@@ -58,6 +61,7 @@ Scenario('With description annotation success',
     description: 'description_annotation_success Description',
   },
   ({ I }) => {
+    I.dontSeeElement('//input');
   });
 
 Scenario('With description annotation failed',
@@ -73,6 +77,7 @@ Scenario('With labels annotation success',
     labels: ['Label1', 'Label2'],
   },
   ({ I }) => {
+    I.dontSeeElement('//input');
   });
 
 Scenario('With labels annotation failed',
@@ -101,6 +106,7 @@ Scenario('With links annotation success',
     ],
   },
   ({ I }) => {
+    I.dontSeeElement('//input');
   });
 
 Scenario('With links annotation failed',
@@ -129,6 +135,7 @@ Scenario('With workitemids annotation success',
     workitemIds: ['29280', '321']
   },
   ({ I }) => {
+    I.dontSeeElement('//input');
   });
 
 Scenario('With workitemids annotation failed',
@@ -163,6 +170,7 @@ Scenario('With all annotations success',
     workitemIds: ['29281', '321']
   },
   ({ I }) => {
+    I.dontSeeElement('//input');
   });
 
 Scenario('With all annotations failed',
@@ -199,6 +207,7 @@ data.add([2, 'string02']);
 data.add([3, 'string03']);
 
 Data(data).Scenario('Parametrized test success', ({ I, current }) => {
+  I.dontSeeElement('//input');
 })
 
 Data(data).Scenario('Parametrized test failed', ({ I, current }) => {
