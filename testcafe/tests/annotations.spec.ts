@@ -49,7 +49,7 @@ test.meta({
     title: 'title failed',
     namespace: 'namespace failed',
     classname: 'classname failed',
-    workItemIds: ['1678', '1679'],
+    workItemIds: ['123', '321'],
     labels: ['label1', 'label2'],
 })('test failed', async t => {
     await t.expect(false).ok();

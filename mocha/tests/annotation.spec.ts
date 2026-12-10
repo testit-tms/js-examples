@@ -77,11 +77,11 @@ describe("Check adding labels", function () {
 
 describe("Check adding workItems", function () {
   it("With workItems annotation success 3", function (this: Context) {
-    this.workItemsIds = ["29276", "321"];
+    this.workItemsIds = ["29276", "29277"];
     assert.equal(true, true);
   });
   it("With workItems annotation failed 3", function (this: Context) {
-    this.workItemsIds = ["4268", "321"];
+    this.workItemsIds = ["123", "321"];
     assert.equal(true, false);
   });
 });
@@ -129,7 +129,7 @@ describe("Check adding all annotations", function () {
     this.description = "description all annotations adding success";
     this.links = links;
     this.labels = ["Label3", "Label4"];
-    this.workItemsIds = ["29277", "321"];
+    this.workItemsIds = ["29276", "29277"];
     assert.equal(true, true);
   });
   it("With all annotation failed", function (this: Context) {
@@ -139,7 +139,7 @@ describe("Check adding all annotations", function () {
     this.description = "description all annotations adding failed";
     this.links = links;
     this.labels = ["Label5", "Label6"];
-    this.workItemsIds = ["4268", "321"];
+    this.workItemsIds = ["123", "321"];
     assert.equal(true, false);
   });
 });

@@ -108,7 +108,7 @@ test("links Annotation failed", () => {
 });
 
 test("workItemIds Annotation success", () => {
-  testit.workItemIds(["29284", "321"]);
+  testit.workItemIds(["29284", "29285"]);
 
   expect(true).toBe(true);
 });
@@ -139,7 +139,7 @@ test("with All Annotations success", () => {
       type: "Issue",
     },
   ]);
-  testit.workItemIds(["29285", "321"]);
+  testit.workItemIds(["29284", "29285"]);
 
   expect(true).toBe(true);
 });
