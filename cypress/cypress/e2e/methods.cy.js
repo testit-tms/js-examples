@@ -148,7 +148,7 @@ describe('example with methods', () => {
   it("workItemIds method success", () => {
     const tms = getTestRuntime();
 
-    tms.addWorkItemIds('5105', '321');
+    tms.addWorkItemIds('5105', '5106');
 
     expect(true).to.equal(true);
   });
@@ -156,7 +156,7 @@ describe('example with methods', () => {
   it("workItemIds method failed", () => {
     const tms = getTestRuntime();
     
-    tms.addWorkItemIds('123', '333');
+    tms.addWorkItemIds('123', '321');
 
     expect(true).to.equal(false);
   });
@@ -264,7 +264,7 @@ describe('example with methods', () => {
       type: "Issue",
       },
     );
-    tms.addWorkItemIds("5105", "123");
+    tms.addWorkItemIds("5105", "5106");
     tms.addAttachments(
       "debug.json",
       JSON.stringify({ foo: "bar" }),
@@ -303,7 +303,7 @@ describe('example with methods', () => {
       type: "Issue",
       },
     );
-    tms.addWorkItemIds("321", "333");
+    tms.addWorkItemIds("123", "321");
     tms.addAttachments(
       "debug.json",
       JSON.stringify({ foo: "bar" }),
